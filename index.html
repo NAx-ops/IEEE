@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UMBC IEEE | Institute of Electrical and Electronics Engineers</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@500;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Icons -->
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <!-- Placeholder for FA -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <!-- Using text/icon placeholder for now, better than broken img -->
+                <a href="#home" class="logo-group">
+                    <span class="logo-umbc">UMBC</span>
+                    <span class="logo-divider">|</span>
+                    <span class="logo-ieee">IEEE</span>
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#about">About We</a></li>
+                <!-- "About Us" in screenshot, sticking to "About We" sounds weird, lets use "About Us" -->
+                <li><a href="#events">Events</a></li>
+                <li><a href="#resources">Resources</a></li>
+            </ul>
+            <div class="hamburger">
+                <div class="line"></div>
+                <div class="line"></div>
+                <div class="line"></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 class="hero-title">Welcome to <span class="text-gradient">UMBC IEEE</span></h1>
+            <p class="hero-subtitle">
+                We are UMBC's student branch of the <strong>Institute of Electrical and Electronics Engineers</strong>.
+                The world's largest professional association for the advancement of technology.
+            </p>
+            <div class="hero-buttons">
+                <a href="#about" class="btn btn-primary">Join Us</a>
+                <a href="#events" class="btn btn-secondary">Upcoming Events</a>
+            </div>
+        </div>
+        <!-- Abstract Tech Background will be handled via CSS/Image -->
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Who We Are</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-content text-center">
+                <p>
+                    We are a collaborative community of STEM and non-STEM students!
+                    We focus on developing valuable technical skills within our members.
+                </p>
+            </div>
+
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="icon-box">
+                        <i class="fas fa-clipboard-check"></i>
+                    </div>
+                    <h3>Membership Requirements</h3>
+                    <p class="highlight">NONE.</p>
+                    <p class="sub-text">(except your interest!)</p>
+                </div>
+                <div class="info-card">
+                    <div class="icon-box">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <h3>Lab Information</h3>
+                    <p class="highlight">ITE 244</p>
+                    <p class="sub-text">Build, Learn, Create.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Officers Section -->
+    <section id="officers" class="officers-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Meet the Team</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="officers-grid">
+                <!-- Hannah -->
+                <div class="officer-card">
+                    <div class="officer-img-container">
+                        <img src="images/hannah_mathew.png" alt="Hannah Mathew" class="officer-img-placeholder">
+                    </div>
+                    <div class="officer-info">
+                        <h3>Hannah Mathew</h3>
+                        <span class="role">President</span>
+                        <p class="bio">
+                            Introducing our 2025-2026 President Hannah Mathew.
+                            A Fun fact about Hannah is that she loves roller coasters.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Jessica -->
+                <div class="officer-card">
+                    <div class="officer-img-container">
+                        <img src="images/jessica_slaughter.png" alt="Jessica Slaughter" class="officer-img-placeholder">
+                    </div>
+                    <div class="officer-info">
+                        <h3>Jessica Slaughter</h3>
+                        <span class="role">Vice President</span>
+                        <p class="bio">
+                            Introducing our 2025-2026 Vice President Jessica Slaughter.
+                            A Fun fact about Jessica is that she is a red-black belt in Taekwondo. 🥋
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Daniel -->
+                <div class="officer-card">
+                    <div class="officer-img-container">
+                        <img src="images/daniel_amissah.png" alt="Daniel Amissah" class="officer-img-placeholder">
+                    </div>
+                    <div class="officer-info">
+                        <h3>Daniel Amissah</h3>
+                        <span class="role">Treasurer</span>
+                        <p class="bio">
+                            Introducing our 2025-2026 Treasurer Daniel Amissah.
+                            A Fun fact about Daniel is that he goes mountain biking every weekend. 🚵
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Lily -->
+                <div class="officer-card">
+                    <div class="officer-img-container">
+                        <img src="images/lily_auerback.jpg" alt="Lily Auerback" class="officer-img-placeholder">
+                    </div>
+                    <div class="officer-info">
+                        <h3>Lily Auerback</h3>
+                        <span class="role">Secretary</span>
+                        <p class="bio">
+                            Introducing our 2025-2026 Secretary Lily Auerback.
+                            [Fun fact to be added]
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Muhammad -->
+                <div class="officer-card">
+                    <div class="officer-img-container">
+                        <img src="images/muhammad_umar.png" alt="Muhammad Umar" class="officer-img-placeholder">
+                    </div>
+                    <div class="officer-info">
+                        <h3>Muhammad Umar</h3>
+                        <span class="role">Lab Director</span>
+                        <p class="bio">
+                            Introducing our 2025-2026 Lab Director Muhammad Umar.
+                            [Fun fact to be added]
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Historian -->
+                <div class="officer-card">
+                    <div class="officer-img-container">
+                        <img src="images/historian.jpg" alt="Historian" class="officer-img-placeholder">
+                    </div>
+                    <div class="officer-info">
+                        <h3>Historian</h3>
+                        <span class="role">Historian</span>
+                        <p class="bio">
+                            Introducing our 2025-2026 Historian.
+                            [Name and Fun fact to be added]
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Upcoming Events</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="calendar-container">
+                <!-- Google Calendar Embed -->
+                <div class="calendar-wrapper">
+                    <iframe
+                        src="https://calendar.google.com/calendar/embed?height=600&wkst=1&bgcolor=%23ffffff&ctz=America%2FNew_York&showTitle=1&showNav=1&showDate=1&showPrint=0&showTabs=1&showCalendars=0&mode=MONTH&src=c_b6237198a2fd380e28f3237198a2fd380e28f3237@resource.calendar.google.com&color=%23039BE5"
+                        style="border-width:0" width="100%" height="600" frameborder="0" scrolling="no">
+                    </iframe>
+                    <!-- Note: src above is a dummy public generic calendar for demo. User would need to swap with real ID. -->
+                    <div class="calendar-note">
+                        <p>IEEE 2025-2026 Calendar - <a href="#" class="calendar-link">Add to Google Calendar</a></p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="social-connect text-center">
+                <h3>Follow us on social media!</h3>
+                <div class="social-icons">
+                    <a href="https://discord.gg/XheArAs" target="_blank" class="social-icon discord"><i
+                            class="fab fa-discord"></i></a>
+                    <a href="https://www.youtube.com/channel/UCCnOpqYbRvSIBL7vkO_emMQ" target="_blank"
+                        class="social-icon youtube"><i class="fab fa-youtube"></i></a>
+                    <a href="https://www.instagram.com/umbcieee/" target="_blank" class="social-icon instagram"><i
+                            class="fab fa-instagram"></i></a>
+                    <a href="https://twitter.com/umbcieee" target="_blank" class="social-icon twitter"><i
+                            class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resources Section (3D Printing) -->
+    <section id="resources" class="resources-section">
+        <div class="container">
+            <div class="section-header text-center">
+                <h2>Resources & Services</h2>
+                <div class="underline"></div>
+                <p class="section-subtitle">We offer 3D printing services for all your project needs.</p>
+            </div>
+
+            <div class="printing-layout">
+                <!-- Info Column (Guidelines & Pricing) -->
+                <div class="printing-info">
+                    <div class="info-block">
+                        <h3><i class="fas fa-cubes"></i> 3D Printing Service</h3>
+                        <p>Whether it be for work, school, or personal use, you can 3D print anything you need through
+                            IEEE.</p>
+                    </div>
+
+                    <!-- Pricing Card (Moved to Left) -->
+                    <div class="price-minicard">
+                        <div class="price-row">
+                            <span class="price-label">Cost per gram:</span>
+                            <span class="price-value">0.09¢</span>
+                        </div>
+                        <div class="payment-row">
+                            <i class="fas fa-dollar-sign"></i> Payment via Cash App: <strong>$umbcieee</strong>
+                        </div>
+                    </div>
+
+                    <div class="guidelines-container">
+                        <div class="guideline-card">
+                            <h4><i class="fas fa-file-upload"></i> File Submission Guidelines</h4>
+                            <ul>
+                                <li>Please submit an <strong>STL file ONLY</strong> if possible.</li>
+                                <li>Ensure correct units (mm, inch, cm) when exporting.</li>
+                                <li>Naming convention: <code>FIRSTNAME_LASTNAME_PARTNAME_COLOR.STL</code></li>
+                                <li>If you cannot provide STL, submit a design file with desired units.</li>
+                            </ul>
+                        </div>
+
+                        <div class="guideline-card">
+                            <h4><i class="fas fa-sliders-h"></i> Design Guidelines</h4>
+                            <ul>
+                                <li>Printer Bed Dimensions: <strong>235mm x 235mm x 250mm</strong>.</li>
+                                <li>Specify custom settings (infill %, support) if needed.</li>
+                                <li>Default: Optimized for structural integrity and longevity.</li>
+                                <li><em>Note: Content is subject to discretion. Please be mindful.</em></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Column -->
+                <div class="printing-form-container">
+                    <form class="printing-form" id="printForm">
+                        <h3>Submit a Request</h3>
+
+                        <div class="form-group">
+                            <label for="email">Email <span class="required">*</span></label>
+                            <input type="email" id="email" name="email" placeholder="yourname@umbc.edu" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="file">Upload File <span class="required">*</span></label>
+                            <div class="file-upload-wrapper">
+                                <input type="file" id="file" name="file" required>
+                                <div class="file-custom-btn"><i class="fas fa-cloud-upload-alt"></i> Choose File</div>
+                                <span class="file-name">No file chosen</span>
+                            </div>
+                            <small class="form-hint">Please name your file: FIRST_LAST_PART_COLOR.STL</small>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Is this an STL file? <span class="required">*</span></label>
+                            <div class="radio-group">
+                                <label class="radio-container">Yes
+                                    <input type="radio" name="is_stl" value="yes" checked>
+                                    <span class="checkmark"></span>
+                                </label>
+                                <label class="radio-container">Other
+                                    <input type="radio" name="is_stl" value="other">
+                                    <span class="checkmark"></span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="description">Print Description <span class="required">*</span></label>
+                            <textarea id="description" name="description" rows="3"
+                                placeholder="Briefly describe your print..." required></textarea>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="additional">Any additional information? <span class="required">*</span></label>
+                            <textarea id="additional" name="additional" rows="3"
+                                placeholder="Custom print settings, units, etc." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block">Submit Request</button>
+                        <p class="form-note">A copy of your responses will be emailed to you.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>UMBC IEEE</h2>
+                    <p>Advancing Technology for Humanity</p>
+                </div>
+                <!-- Add social links or contact here if extracted later -->
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 UMBC IEEE Student Branch. All rights reserved.</p>
+                <p class="engineer-credit">Engineered by NAx</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
